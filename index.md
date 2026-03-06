@@ -6,7 +6,7 @@
 
 # Datenschutzerklärung – ZUME App
 
-**Stand: März 2025**
+**Stand: März 2026**
 
 ## Kurzfassung
 
